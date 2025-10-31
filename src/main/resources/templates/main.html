@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="ISO-8859-1" />
+    <title>Music CRUD</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Music CRUD</h1>
+        <a href="/add-music"><button>Add Record</button></a>
+        <a href="/view-music"><button>Fetch Records</button></a>
+    </div>
+
+    <script th:if="${message}">
+        alert("[[${message}]]")
+    </script>
+</body>
+</html>

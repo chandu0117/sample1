@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Edit Music Record</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Edit Music Record</h1>
+        <form action="/add-music" method="post">
+            Name: <input type="text" name="name" th:value="${movie.name}"><br><br>
+            <br> Description: <input type="text" name="description" th:value="${movie.description}"><br>><br>
+            <br> Image URL: <input type="text" name="imageurl" th:value="${movie.imageurl}"><br>><br>
+            <br> Rating: <input type="text" name="ratings" th:value="${movie.ratings}"><br>><br>
+            <br> Genre:
+            <select name="genre">
+                <option value="Action">Action</option>
+                <option value="Romance">Romance</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Tragedy">Tragedy</option>
+                <option value="Horror">Horror</option>
+            </select> <br><br>
+            <button>Update</button>
+        </form>
+    </div>
+</body>
+</html>

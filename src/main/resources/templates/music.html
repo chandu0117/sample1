@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music List</title>
+</head>
+<body>
+    <div>
+        <h1>Music List</h1>
+
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Image</th>
+                <th>Description</th>
+                <th>Rating</th>
+                <th>Genre</th>
+                <th>Actions</th>
+            </tr>
+
+            <tr th:each="m : ${music}">
+                <td th:text="${m.name}"></td>
+                <td><img th:src="${m.imageurl}" height="100px" width="100px"></td>
+                <td th:text="${m.description}"></td>
+                <td th:text="${m.ratings}"></td>
+                <td th:text="${m.genre}"></td>
+                <td>
+                    <button>Edit</button>
+                    <a th:href="'/delete?id='+${m.id}"></a><button>Delete</button></a>
+                    <a th:href="'/edit?id='+${m.id}"></a><button>Edit</button></a>
+                    
+                </td>
+            </tr>
+        </table>
+
+        <a href="/"><button>Back</button></a>
+    </div>
+</body>
+</html>

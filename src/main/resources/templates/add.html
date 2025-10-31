@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Music Record</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Add Music Record</h1>
+        <form action="/add-music" method="post">
+            Name: <input type="text" name="name"><br>
+            <br> Description: <input type="text" name="description"><br>
+            <br> Image URL: <input type="text" name="imageurl"><br>
+            <br> Rating: <input type="text" name="ratings"><br>
+            <br> Genre:
+            <select name="genre">
+                <option value="Action">Action</option>
+                <option value="Romance">Romance</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Tragedy">Tragedy</option>
+                <option value="Horror">Horror</option>
+            </select> <br><br>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+</body>
+</html>
